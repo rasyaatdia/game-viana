@@ -5,6 +5,7 @@ edition = "2021"
 
 [lib]
 name = "viana_farm_rust"
+path = "src/main.rs"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
